@@ -1,0 +1,13 @@
+{
+  "name": "mern-image-upload",
+  "version": "1.0.0",
+  "description": "MERN Stack image upload and storage system with sleek dark UI and smart fallback database",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "node backend/server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
